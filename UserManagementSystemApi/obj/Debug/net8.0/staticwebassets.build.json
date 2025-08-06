@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8w7qQJjPL5t7vV3FDiItXQYkaHlRIERJFs5fNuJ0hAM=",
+  "Source": "UserManagementSystemApi",
+  "BasePath": "_content/UserManagementSystemApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

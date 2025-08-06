@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\views\\role\\manageuserroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\views\\role\\manageuserroles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\views\\role\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\views\\role\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\views\\role\\detailsusersinrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\views\\role\\detailsusersinrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|c:\\users\\abdullah adly\\source\\repos\\usermanagementsystemapp\\usermanagementsystemapp\\views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3803D9-521E-4619-AE9A-ACF454F1C324}|UserManagementSystemApp\\UserManagementSystemApp.csproj|solutionrelative:usermanagementsystemapp\\views\\user\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManageUserRoles.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\ManageUserRoles.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Views\\Role\\ManageUserRoles.cshtml",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\ManageUserRoles.cshtml",
+              "RelativeToolTip": "UserManagementSystemApp\\Views\\Role\\ManageUserRoles.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:57:29.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetailsUsersInRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\DetailsUsersInRole.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Views\\Role\\DetailsUsersInRole.cshtml",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\DetailsUsersInRole.cshtml",
+              "RelativeToolTip": "UserManagementSystemApp\\Views\\Role\\DetailsUsersInRole.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC0AAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:55:34.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "UserManagementSystemApp\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGUAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:51:01.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\Edit.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Views\\Role\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\Edit.cshtml",
+              "RelativeToolTip": "UserManagementSystemApp\\Views\\Role\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:50:06.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\User\\Details.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Views\\User\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\User\\Details.cshtml",
+              "RelativeToolTip": "UserManagementSystemApp\\Views\\User\\Details.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAIYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:48:23.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\Index.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Views\\Role\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Views\\Role\\Index.cshtml",
+              "RelativeToolTip": "UserManagementSystemApp\\Views\\Role\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwEUAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T10:42:15.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "UserManagementSystemApp\\Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\Abdullah Adly\\source\\repos\\UserManagementSystemApp\\UserManagementSystemApp\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "UserManagementSystemApp\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwHoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T10:40:23.35Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
